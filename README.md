@@ -10,6 +10,12 @@ It centralizes dependency and plugin management, enforces consistent configurati
 ## Usage
 This project serves as a template for creating Quarkus-based REST applications with a standardized structure and configuration.
 
+### Java version
+
+The default compilation target is Java 25 for both CLI and server applications.
+When upgrading from Java 21, use JDK 25 or newer to build downstream projects and
+Java 25 or newer to run applications compiled with this default.
+
 ### Client module
 
 ```xml
